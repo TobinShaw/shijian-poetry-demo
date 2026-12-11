@@ -1,0 +1,3 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>诗笺 · 现场写诗</title><body style="max-width:36rem;margin:14vh auto;padding:1.5rem;font:18px/1.6 system-ui;background:#f7f4ec;color:#254d40"><h1>诗笺 · 现场写诗</h1><p id="msg">正在连接主办方的写诗工房…</p><button onclick="location.reload()">重新连接</button><script>
+fetch('live.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(x=>{const u=new URL(x.url);if(u.protocol!=='https:'||!/^([a-z0-9-]+\.)+(lhr\.life)$/.test(u.hostname))throw Error();location.replace(u.origin+'/')}).catch(()=>{document.getElementById('msg').textContent='暂时没有取得现场地址，请稍后重试。'})
+</script></body></html>
