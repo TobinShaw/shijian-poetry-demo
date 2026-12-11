@@ -3,3 +3,4 @@
 [hidden]{display:none!important}
 
 .long-label{margin-top:13px}textarea{display:block;min-height:6.2em}#mode{font-size:14px;color:#52665b}#poem,#result p,#result h2{overflow-wrap:anywhere}
+@media(max-width:700px){.leaf{display:block;margin:16px 0 20px;padding-left:12px}.leaf small{display:none}.leaf blockquote{font-size:17px;line-height:1.5;margin:0}.leaf br{display:none}.leaf cite{font-size:12px}}
